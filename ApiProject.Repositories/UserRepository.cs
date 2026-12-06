@@ -5,66 +5,42 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 using ApiProject.Entities;
+using Microsoft.EntityFrameworkCore;
 
 namespace ApiProject.Repositories
 {
     public class UserRepository : IUserRepository
     {
-        readonly static string filePath = "user.txt";
+        private readonly NesspresoContext _context;
 
-
-        public User Create(User user)
+        public UserRepository(NesspresoContext context)
         {
-            int numberOfUsers = System.IO.File.ReadLines(filePath).Count();
-            user.UserId = numberOfUsers + 1;
-            string userJson = JsonSerializer.Serialize(user);
-            File.AppendAllText(filePath, userJson + Environment.NewLine);
+            _context = context;
+        }
+
+        public async Task<User> CreateAsync(User user)
+        {
+            await _context.Users.AddAsync(user);
+            await _context.SaveChangesAsync();
+
             return user;
         }
 
-
-        public User Login(LoginUser userlogin)
+        public async Task<User?> LoginAsync(LoginUser userlogin)
         {
-            using (StreamReader reader = System.IO.File.OpenText(filePath))
-            {
-                string? currentUserInFile;
-                while ((currentUserInFile = reader.ReadLine()) != null)
-                {
-                    User user = JsonSerializer.Deserialize<User>(currentUserInFile);
-                    if (user.Email == userlogin.Email)
-                        return user;
-                }
-
-            }
-            return null;
+            return await _context.Users.FirstOrDefaultAsync(user => user.Email == userlogin.Email && user.Password == userlogin.Pass);
         }
 
-
-        public void Update(int id, User userToUpdate)
+        public async Task UpdateAsync(int id, User userToUpdate)
         {
-            string textToReplace = string.Empty;
-            using (StreamReader reader = System.IO.File.OpenText(filePath))
-            {
-                string currentUserInFile;
-                while ((currentUserInFile = reader.ReadLine()) != null)
-                {
-                    User user = JsonSerializer.Deserialize<User>(currentUserInFile);
-                    if (user.UserId == id)
-                    {
-                        textToReplace = currentUserInFile;
-                        break;
-                    }
+            userToUpdate.Id = id;
+            _context.Users.Update(userToUpdate);
+            await _context.SaveChangesAsync();
+        }
 
-                }
-            }
-            if (textToReplace != string.Empty)
-            {
-                userToUpdate.UserId = id;
-                string text = System.IO.File.ReadAllText(filePath);
-                text = text.Replace(textToReplace,
-                JsonSerializer.Serialize(userToUpdate));
-                System.IO.File.WriteAllText(filePath, text);
-            }
+        public async Task<User?> GetByIdAsync(int id)
+        {
+            return await _context.Users.FindAsync(id);
         }
     }
 }

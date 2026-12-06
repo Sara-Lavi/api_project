@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "EcUp8RyvKcHw+IQi9U2o1RpnA/A3Gy6ojk5BZa2x9Mc=",
+  "Hash": "vimDnqgsiNmKk72WWLch4Rs1J7ic48QkXve2uPzITYs=",
   "Source": "ApiProject",
   "BasePath": "_content/ApiProject",
   "Mode": "Default",
@@ -52,8 +52,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "uani1hv83x",
-      "Integrity": "ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8=",
+      "Fingerprint": "zvzwd12oos",
+      "Integrity": "r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\home.js"
@@ -94,8 +94,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "1jy5y4tl6v",
-      "Integrity": "8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY=",
+      "Fingerprint": "4h8nxzi9qt",
+      "Integrity": "WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\update.js"
@@ -195,7 +195,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2363"
+          "Value": "2367"
         },
         {
           "Name": "Content-Type",
@@ -203,11 +203,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8=\""
+          "Value": "\"r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:06 GMT"
+          "Value": "Wed, 02 Dec 2026 22:53:20 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -217,12 +217,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8="
+          "Value": "sha256-r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI="
         }
       ]
     },
     {
-      "Route": "home.uani1hv83x.js",
+      "Route": "home.zvzwd12oos.js",
       "AssetFile": "D:\\ApiProject\\ApiProject\\wwwroot\\home.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -232,7 +232,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2363"
+          "Value": "2367"
         },
         {
           "Name": "Content-Type",
@@ -240,11 +240,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8=\""
+          "Value": "\"r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:06 GMT"
+          "Value": "Wed, 02 Dec 2026 22:53:20 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -254,7 +254,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "uani1hv83x"
+          "Value": "zvzwd12oos"
         },
         {
           "Name": "label",
@@ -262,7 +262,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8="
+          "Value": "sha256-r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI="
         }
       ]
     },
@@ -312,7 +312,7 @@
       ]
     },
     {
-      "Route": "update.1jy5y4tl6v.js",
+      "Route": "update.4h8nxzi9qt.js",
       "AssetFile": "D:\\ApiProject\\ApiProject\\wwwroot\\update.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -322,7 +322,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1755"
+          "Value": "1767"
         },
         {
           "Name": "Content-Type",
@@ -330,11 +330,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY=\""
+          "Value": "\"WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:34 GMT"
+          "Value": "Wed, 02 Dec 2026 22:55:12 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -344,7 +344,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "1jy5y4tl6v"
+          "Value": "4h8nxzi9qt"
         },
         {
           "Name": "label",
@@ -352,7 +352,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY="
+          "Value": "sha256-WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0="
         }
       ]
     },
@@ -404,7 +404,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1755"
+          "Value": "1767"
         },
         {
           "Name": "Content-Type",
@@ -412,11 +412,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY=\""
+          "Value": "\"WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:34 GMT"
+          "Value": "Wed, 02 Dec 2026 22:55:12 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -426,7 +426,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY="
+          "Value": "sha256-WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0="
         }
       ]
     }

@@ -1,5 +1,6 @@
 using ApiProject.Repositories;
 using ApiProject.Services;
+using Microsoft.EntityFrameworkCore;
 
 namespace ApiProject
 {
@@ -16,9 +17,17 @@ namespace ApiProject
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
 
-            builder.Services.AddScoped<IUserRepository, UserRepository>();
-            builder.Services.AddScoped<IUserService, UserService>();
-            builder.Services.AddScoped<IPasswordService, PasswordService>();
+            builder.Services.AddTransient<IUserService, UserService>();
+            builder.Services.AddTransient<IUserRepository, UserRepository>();
+            builder.Services.AddTransient<IPasswordService, PasswordService>();
+            builder.Services.AddTransient<ICategoryServicecs, CategoryService>();
+            builder.Services.AddTransient<ICategoryRepository, CategoryRepository>();
+            builder.Services.AddTransient<IOrderService, OrderService>();
+            builder.Services.AddTransient<IOrderRepository, OrderRepository>();
+            builder.Services.AddTransient<IProductRepository, ProductRepository>();
+            builder.Services.AddTransient<IProductService, ProductService>();
+
+            builder.Services.AddDbContext<NesspresoContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
             var app = builder.Build();
             app.UseStaticFiles();

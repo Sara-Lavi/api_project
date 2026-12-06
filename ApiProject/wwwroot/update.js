@@ -2,10 +2,10 @@
 const dataUser = sessionStorage.getItem("dataUser")
 const user = {
     email: JSON.parse(dataUser).email,
-    pass: JSON.parse(dataUser).pass,
+    password: JSON.parse(dataUser).password,
     firstName: JSON.parse(dataUser).firstName,
     lastName: JSON.parse(dataUser).lastName,
-    id: JSON.parse(dataUser).userId
+    id: JSON.parse(dataUser).id
 }
 
 const title = document.getElementById("title")
@@ -19,7 +19,7 @@ const show = () => {
     const email = document.getElementById("email")
     email.value = user.email
     const password = document.getElementById("pass")
-    password.value = user.pass
+    password.value = user.password
     const firstName = document.getElementById("firstName")
     firstName.value = user.firstName
     const lastName = document.getElementById("lastName")
@@ -30,7 +30,7 @@ const update = async () => {
 
     const userDetails = {
         email: document.getElementById("email").value,
-        pass: document.getElementById("pass").value,
+        password: document.getElementById("pass").value,
         firstName: document.getElementById("firstName").value,
         lastName: document.getElementById("lastName").value
     }

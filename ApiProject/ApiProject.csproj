@@ -11,13 +11,16 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.11">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
     <PackageReference Include="Microsoft.QualityTools.Testing.Fakes" Version="17.5.0-beta.23060.1" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
     <PackageReference Include="zxcvbn-core" Version="7.0.92" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ApiProject.Entity\ApiProject.Entities.csproj" />
     <ProjectReference Include="..\ApiProject.Repositories\ApiProject.Repositories.csproj" />
     <ProjectReference Include="..\ApiProject.Services\ApiProject.Services.csproj" />
   </ItemGroup>

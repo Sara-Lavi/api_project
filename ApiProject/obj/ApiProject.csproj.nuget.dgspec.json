@@ -4,14 +4,14 @@
     "D:\\ApiProject\\ApiProject\\ApiProject.csproj": {}
   },
   "projects": {
-    "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj": {
+    "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj",
+        "projectUniqueName": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj",
         "projectName": "ApiProject.Entities",
-        "projectPath": "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj",
+        "projectPath": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "D:\\ApiProject\\ApiProject.Entity\\obj\\",
+        "outputPath": "D:\\ApiProject\\ApiProject.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -99,8 +99,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj": {
-                "projectPath": "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj"
+              "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj"
               }
             }
           }
@@ -120,6 +120,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -169,8 +175,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj": {
-                "projectPath": "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj"
+              "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj"
               },
               "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
                 "projectPath": "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj"
@@ -248,9 +254,6 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj": {
-                "projectPath": "D:\\ApiProject\\ApiProject.Entity\\ApiProject.Entities.csproj"
-              },
               "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
                 "projectPath": "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj"
               },
@@ -276,6 +279,12 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
             "Microsoft.QualityTools.Testing.Fakes": {
               "target": "Package",
               "version": "[17.5.0-beta.23060.1, )"

@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ApiProject.Entity\ApiProject.Entities.csproj" />
+    <ProjectReference Include="..\ApiProject.Entities\ApiProject.Entities.csproj" />
     <ProjectReference Include="..\ApiProject.Repositories\ApiProject.Repositories.csproj" />
   </ItemGroup>
 

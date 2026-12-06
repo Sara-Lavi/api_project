@@ -99,7 +99,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2363"
+          "Value": "2367"
         },
         {
           "Name": "Content-Type",
@@ -107,22 +107,22 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8=\""
+          "Value": "\"r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:06 GMT"
+          "Value": "Wed, 02 Dec 2026 22:53:20 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8="
+          "Value": "sha256-r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI="
         }
       ]
     },
     {
-      "Route": "home.uani1hv83x.js",
+      "Route": "home.zvzwd12oos.js",
       "AssetFile": "home.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -136,7 +136,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2363"
+          "Value": "2367"
         },
         {
           "Name": "Content-Type",
@@ -144,21 +144,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8=\""
+          "Value": "\"r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:06 GMT"
+          "Value": "Wed, 02 Dec 2026 22:53:20 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "uani1hv83x"
+          "Value": "zvzwd12oos"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-ikS4O7SkmcG8yN4s0stLa6aFL8m+A71tjgZIFb1YLc8="
+          "Value": "sha256-r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI="
         },
         {
           "Name": "label",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "Route": "update.1jy5y4tl6v.js",
+      "Route": "update.4h8nxzi9qt.js",
       "AssetFile": "update.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -226,7 +226,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1755"
+          "Value": "1767"
         },
         {
           "Name": "Content-Type",
@@ -234,21 +234,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY=\""
+          "Value": "\"WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:34 GMT"
+          "Value": "Wed, 02 Dec 2026 22:55:12 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "1jy5y4tl6v"
+          "Value": "4h8nxzi9qt"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY="
+          "Value": "sha256-WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0="
         },
         {
           "Name": "label",
@@ -308,7 +308,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1755"
+          "Value": "1767"
         },
         {
           "Name": "Content-Type",
@@ -316,17 +316,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY=\""
+          "Value": "\"WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 12 Nov 2026 18:28:34 GMT"
+          "Value": "Wed, 02 Dec 2026 22:55:12 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-8793xiK7Zv6aTxi1Nyveak8E3Qn6IznBvm0dIddAPIY="
+          "Value": "sha256-WOi/n/18N+6sYe4U+9vy0xlYcR8x0w7OGfe+LuvyAa0="
         }
       ]
     }

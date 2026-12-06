@@ -9,10 +9,12 @@ namespace ApiProject.Services
 {
     public interface IUserService
     {
-        public User NewUser(User user);
+        public Task<User> NewUserAsync(User user);
 
-        public User Login(LoginUser userlogin);
+        public Task<User?> LoginAsync(LoginUser userlogin);
 
-        public void Update(int id, User users);
+        public Task UpdateAsync(int id, User users);
+
+        public Task<User?> GetByIdAsync(int id);
     }
 }

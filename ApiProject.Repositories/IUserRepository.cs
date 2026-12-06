@@ -9,10 +9,12 @@ namespace ApiProject.Repositories
 {
     public interface IUserRepository
     {
-        public User Create(User user);
+        public Task<User> CreateAsync(User user);
 
-        public User Login(LoginUser userlogin); 
+        public Task<User?> LoginAsync(LoginUser userlogin); 
 
-        public void Update(int id, User users);
+        public Task UpdateAsync(int id, User users);
+
+        public Task<User?> GetByIdAsync(int id);
     }
 }

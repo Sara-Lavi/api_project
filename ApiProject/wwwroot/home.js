@@ -3,7 +3,7 @@ const register = async () => {
 
     const userData = {
         email: document.getElementById("email").value,
-        pass: document.getElementById("pass").value,
+        password: document.getElementById("pass").value,
         firstName: document.getElementById("firstName").value,
         lastName: document.getElementById("lastName").value
     }

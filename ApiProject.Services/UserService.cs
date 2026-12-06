@@ -18,27 +18,29 @@ namespace ApiProject.Services
             _userRepository = userRepository;
         }
 
-
-        public User NewUser(User user)
+        public async Task<User> NewUserAsync(User user)
         {
-            return _userRepository.Create(user);
+            return await _userRepository.CreateAsync(user);
         }
 
-
-        public User Login(LoginUser userlogin)
+        public async Task<User?> LoginAsync(LoginUser userlogin)
         {
-            User user = _userRepository.Login(userlogin);
-            if (user != null && user.Pass == userlogin.Pass)
+            User user = await _userRepository.LoginAsync(userlogin);
+            if (user != null && user.Password == userlogin.Pass)
             {
                 return user;
             }
             return null;
         }
 
-
-        public void Update(int id, User users)
+        public async Task UpdateAsync(int id, User users)
         {
-            _userRepository.Update(id, users);
+            await _userRepository.UpdateAsync(id, users);
+        }
+
+        public async Task<User?> GetByIdAsync(int id)
+        {
+            return await _userRepository.GetByIdAsync(id);
         }
     }
 }

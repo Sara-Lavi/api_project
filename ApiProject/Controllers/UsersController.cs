@@ -22,42 +22,32 @@ namespace ApiProject.Controllers
             _passwordService = passwordService;
         }
 
-        // GET: api/<UsersController>
-        [HttpGet]
-        public IEnumerable<string> Get()
-        {
-            return new string[] { "value1", "value2" };
-        }
-
         // GET api/<UsersController>/5
         [HttpGet("{id}")]
-        public string Get(int id)
+        public async Task<ActionResult<User>> Get(int id)
         {
-            return "value";
+            User? user = await _userService.GetByIdAsync(id);
+
+            if (user != null)
+                return Ok(user);
+            return NotFound();
         }
 
         // POST api/<UsersController>
         [HttpPost]
-        public ActionResult Post([FromBody]User user)
+        public async Task<ActionResult<User>> Post([FromBody]User user)
         {
-            try
-            {
-                int  result = _passwordService.CheckStrongPass(user.Pass);
-                if (result < 3)
-                    throw new Exception("Password too weak");
-            }
-            catch (Exception ex)
-            {
-                return BadRequest(ex.Message);
-            }
-            User user_1 = _userService.NewUser(user);
-            return CreatedAtAction(nameof(Get), new { id = user_1.UserId }, user_1);
+            if (_passwordService.CheckStrongPass(user.Password) < 3)
+                return BadRequest("Password too weak");
+
+            User user_1 = await _userService.NewUserAsync(user);
+            return CreatedAtAction(nameof(Get), new { id = user_1.Id }, user_1);
         }  
 
         [HttpPost("login")]
-        public ActionResult Post([FromBody] LoginUser userlogin)
+        public async Task<ActionResult<User>> Post([FromBody] LoginUser userlogin)
         { 
-            User user = _userService.Login(userlogin);
+            User user = await _userService.LoginAsync(userlogin);
             if(user != null)
                 return Ok(user);
             return NoContent();
@@ -65,26 +55,13 @@ namespace ApiProject.Controllers
 
         // PUT api/<UsersController>/5
         [HttpPut("{id}")]
-        public IActionResult Put(int id, [FromBody]User user)
+        public async Task<IActionResult> Put(int id, [FromBody]User user)
         {
-            try
-            {
-                int result = _passwordService.CheckStrongPass(user.Pass);
-                if (result < 3)
-                    throw new Exception("Password too weak");
-            }
-            catch (Exception ex)
-            {
-                return BadRequest(ex.Message);
-            }
-            _userService.Update(id, user);
-            return Ok();
-        }
+            if (_passwordService.CheckStrongPass(user.Password) < 3)
+                return BadRequest("Password too weak");
 
-        // DELETE api/<UsersController>/5
-        [HttpDelete("{id}")]
-        public void Delete(int id)
-        {
+            await _userService.UpdateAsync(id, user);
+            return Ok();
         }
     }
 }
