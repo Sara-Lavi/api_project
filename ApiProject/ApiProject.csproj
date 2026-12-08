@@ -11,6 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.11">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
@@ -21,6 +22,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ApiProject.DTOs\ApiProject.DTOs.csproj" />
     <ProjectReference Include="..\ApiProject.Repositories\ApiProject.Repositories.csproj" />
     <ProjectReference Include="..\ApiProject.Services\ApiProject.Services.csproj" />
   </ItemGroup>

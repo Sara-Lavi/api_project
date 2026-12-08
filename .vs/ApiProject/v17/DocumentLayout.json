@@ -7,24 +7,16 @@
       "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFCD609B-EAD3-417A-AF2D-133AE72DD458}|ApiProject.Services\\ApiProject.Services.csproj|d:\\apiproject\\apiproject.services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFCD609B-EAD3-417A-AF2D-133AE72DD458}|ApiProject.Services\\ApiProject.Services.csproj|solutionrelative:apiproject.services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|d:\\apiproject\\apiproject.dtos\\dtocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|solutionrelative:apiproject.dtos\\dtocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F012980-A6AC-4119-AE03-9D2F9B32D657}|ApiProject.Repositories\\ApiProject.Repositories.csproj|d:\\apiproject\\apiproject.repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F012980-A6AC-4119-AE03-9D2F9B32D657}|ApiProject.Repositories\\ApiProject.Repositories.csproj|solutionrelative:apiproject.repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFCD609B-EAD3-417A-AF2D-133AE72DD458}|ApiProject.Services\\ApiProject.Services.csproj|d:\\apiproject\\apiproject.services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFCD609B-EAD3-417A-AF2D-133AE72DD458}|ApiProject.Services\\ApiProject.Services.csproj|solutionrelative:apiproject.services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F012980-A6AC-4119-AE03-9D2F9B32D657}|ApiProject.Repositories\\ApiProject.Repositories.csproj|d:\\apiproject\\apiproject.repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F012980-A6AC-4119-AE03-9D2F9B32D657}|ApiProject.Repositories\\ApiProject.Repositories.csproj|solutionrelative:apiproject.repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|d:\\apiproject\\apiproject.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|solutionrelative:apiproject.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,84 +46,54 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Entities\\Category.cs",
+              "RelativeDocumentMoniker": "ApiProject.Entities\\Category.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject.Entities\\Category.cs",
+              "RelativeToolTip": "ApiProject.Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:34:07.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "CategoriesController.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Controllers\\CategoriesController.cs",
               "RelativeDocumentMoniker": "ApiProject\\Controllers\\CategoriesController.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject\\Controllers\\CategoriesController.cs*",
-              "RelativeToolTip": "ApiProject\\Controllers\\CategoriesController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "ToolTip": "D:\\ApiProject\\ApiProject\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ApiProject\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:03:47.813Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "ApiProject.Repositories\\ProductRepository.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.Repositories\\ProductRepository.cs",
-              "RelativeToolTip": "ApiProject.Repositories\\ProductRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAMwCQAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:05:03.057Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Repositories\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "ApiProject.Repositories\\IProductRepository.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.Repositories\\IProductRepository.cs",
-              "RelativeToolTip": "ApiProject.Repositories\\IProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:04:22.987Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "ApiProject.Services\\ProductService.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.Services\\ProductService.cs",
-              "RelativeToolTip": "ApiProject.Services\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:03:40.355Z",
+              "WhenOpened": "2026-12-08T00:33:32.836Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Services\\IProductService.cs",
-              "RelativeDocumentMoniker": "ApiProject.Services\\IProductService.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.Services\\IProductService.cs",
-              "RelativeToolTip": "ApiProject.Services\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Title": "DtoCategory.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoCategory.cs",
+              "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoCategory.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject.DTOs\\DtoCategory.cs",
+              "RelativeToolTip": "ApiProject.DTOs\\DtoCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:03:05.173Z",
+              "WhenOpened": "2026-12-08T00:33:28.025Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "ApiProject\\Controllers\\ProductsController.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "ApiProject\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAUAAAAAAAAAA==",
+              "Title": "AutoMapper.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\AutoMapper.cs",
+              "RelativeDocumentMoniker": "ApiProject\\AutoMapper.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject\\AutoMapper.cs",
+              "RelativeToolTip": "ApiProject\\AutoMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:00:41.461Z",
+              "WhenOpened": "2026-12-07T23:28:53.477Z",
               "EditorCaption": ""
             }
           ]

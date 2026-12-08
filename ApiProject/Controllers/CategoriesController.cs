@@ -1,6 +1,8 @@
 ﻿using System.Threading.Tasks;
+using ApiProject.DTOs;
 using ApiProject.Entities;
 using ApiProject.Services;
+using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
@@ -12,21 +14,21 @@ namespace ApiProject.Controllers
     public class CategoriesController : ControllerBase
     {
         private readonly ICategoryServicecs _categoryService;
+        private readonly IMapper _mapper;
 
-        public CategoriesController(ICategoryServicecs categoryService)
+        public CategoriesController(ICategoryServicecs categoryService, IMapper mapper)
         {
             _categoryService = categoryService;
+            _mapper = mapper;
         }
         // GET: api/<CategoriesController>
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<Category>>> Get()
+        public async Task<ActionResult<IEnumerable<CategoryDto>>> Get()
         {
             IEnumerable<Category> categories = await _categoryService.GetAsync();
-            if (categories != null)
-            {
-                return Ok(categories);
-            }
-            return NotFound();
+            if (categories == null)
+                return NotFound();
+            return Ok(_mapper.Map<CategoryDto>(categories));
         }
     }
 }

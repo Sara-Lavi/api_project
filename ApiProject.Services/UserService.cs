@@ -23,10 +23,10 @@ namespace ApiProject.Services
             return await _userRepository.CreateAsync(user);
         }
 
-        public async Task<User?> LoginAsync(LoginUser userlogin)
+        public async Task<User?> LoginAsync(string email, string password)
         {
-            User user = await _userRepository.LoginAsync(userlogin);
-            if (user != null && user.Password == userlogin.Pass)
+            User user = await _userRepository.LoginAsync(email);
+            if (user != null && user.Password == password)
             {
                 return user;
             }

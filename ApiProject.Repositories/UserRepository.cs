@@ -26,9 +26,9 @@ namespace ApiProject.Repositories
             return user;
         }
 
-        public async Task<User?> LoginAsync(LoginUser userlogin)
+        public async Task<User?> LoginAsync(string email)
         {
-            return await _context.Users.FirstOrDefaultAsync(user => user.Email == userlogin.Email && user.Password == userlogin.Pass);
+            return await _context.Users.FirstOrDefaultAsync(user => user.Email == email);
         }
 
         public async Task UpdateAsync(int id, User userToUpdate)

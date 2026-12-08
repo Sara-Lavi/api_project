@@ -11,7 +11,7 @@ namespace ApiProject.Repositories
     {
         public Task<User> CreateAsync(User user);
 
-        public Task<User?> LoginAsync(LoginUser userlogin); 
+        public Task<User?> LoginAsync(string email); 
 
         public Task UpdateAsync(int id, User users);
 

@@ -11,7 +11,7 @@ namespace ApiProject.Services
     {
         public Task<User> NewUserAsync(User user);
 
-        public Task<User?> LoginAsync(LoginUser userlogin);
+        public Task<User?> LoginAsync(string email, string password);
 
         public Task UpdateAsync(int id, User users);
 
