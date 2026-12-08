@@ -1,6 +1,7 @@
 using ApiProject.Repositories;
 using ApiProject.Services;
 using Microsoft.EntityFrameworkCore;
+using NLog.Web;
 
 namespace ApiProject
 {
@@ -26,6 +27,8 @@ namespace ApiProject
             builder.Services.AddTransient<IOrderRepository, OrderRepository>();
             builder.Services.AddTransient<IProductRepository, ProductRepository>();
             builder.Services.AddTransient<IProductService, ProductService>();
+
+            builder.Host.UseNLog();
 
             builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
 

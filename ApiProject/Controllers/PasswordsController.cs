@@ -13,8 +13,7 @@ namespace ApiProject.Controllers
 
         public PasswordsController(IPasswordService passwordService)
         {
-            _passwordService = passwordService;
-        }
+            _passwordService = passwordService;        }
 
         // POST api/<PasswordsController>
         [HttpPost]

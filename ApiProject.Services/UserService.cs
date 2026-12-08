@@ -5,21 +5,24 @@ using System.Text;
 using System.Threading.Tasks;
 using ApiProject.Entities;
 using ApiProject.Repositories;
+using Microsoft.Extensions.Logging;
 
 namespace ApiProject.Services
 {
     public class UserService : IUserService
     {
         private readonly IUserRepository _userRepository;
+        private readonly ILogger<UserService> _logger;
 
-
-        public UserService(IUserRepository userRepository)
+        public UserService(IUserRepository userRepository, ILogger<UserService> logger)
         {
             _userRepository = userRepository;
+            _logger = logger;
         }
 
         public async Task<User> NewUserAsync(User user)
         {
+            _logger.LogInformation($"New user registered. UserId: {user.Id}");
             return await _userRepository.CreateAsync(user);
         }
 
@@ -28,6 +31,7 @@ namespace ApiProject.Services
             User user = await _userRepository.LoginAsync(email);
             if (user != null && user.Password == password)
             {
+                _logger.LogInformation($"User logged in. UserId: {user.Id}");
                 return user;
             }
             return null;
@@ -35,6 +39,7 @@ namespace ApiProject.Services
 
         public async Task UpdateAsync(int id, User users)
         {
+            _logger.LogInformation($"User updated items. UserId: {id}");
             await _userRepository.UpdateAsync(id, users);
         }
 

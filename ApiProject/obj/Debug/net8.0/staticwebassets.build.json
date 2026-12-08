@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "vimDnqgsiNmKk72WWLch4Rs1J7ic48QkXve2uPzITYs=",
+  "Hash": "u48jBEjubIvNOTh1DA06Gnq43w/kuixt27nwG1YvwGc=",
   "Source": "ApiProject",
   "BasePath": "_content/ApiProject",
   "Mode": "Default",
@@ -52,8 +52,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "zvzwd12oos",
-      "Integrity": "r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=",
+      "Fingerprint": "ilwfyaeqin",
+      "Integrity": "xnzQaHDZq8A8kyessG/c4K4rYb2eM62cmkCC/WJbFMA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\home.js"
@@ -185,6 +185,51 @@
       ]
     },
     {
+      "Route": "home.ilwfyaeqin.js",
+      "AssetFile": "D:\\ApiProject\\ApiProject\\wwwroot\\home.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2371"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xnzQaHDZq8A8kyessG/c4K4rYb2eM62cmkCC/WJbFMA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 08 Dec 2026 01:52:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ilwfyaeqin"
+        },
+        {
+          "Name": "label",
+          "Value": "home.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xnzQaHDZq8A8kyessG/c4K4rYb2eM62cmkCC/WJbFMA="
+        }
+      ]
+    },
+    {
       "Route": "home.js",
       "AssetFile": "D:\\ApiProject\\ApiProject\\wwwroot\\home.js",
       "Selectors": [],
@@ -195,7 +240,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2367"
+          "Value": "2371"
         },
         {
           "Name": "Content-Type",
@@ -203,11 +248,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=\""
+          "Value": "\"xnzQaHDZq8A8kyessG/c4K4rYb2eM62cmkCC/WJbFMA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 02 Dec 2026 22:53:20 GMT"
+          "Value": "Tue, 08 Dec 2026 01:52:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -217,52 +262,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI="
-        }
-      ]
-    },
-    {
-      "Route": "home.zvzwd12oos.js",
-      "AssetFile": "D:\\ApiProject\\ApiProject\\wwwroot\\home.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2367"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 02 Dec 2026 22:53:20 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "zvzwd12oos"
-        },
-        {
-          "Name": "label",
-          "Value": "home.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI="
+          "Value": "sha256-xnzQaHDZq8A8kyessG/c4K4rYb2eM62cmkCC/WJbFMA="
         }
       ]
     },

@@ -30,8 +30,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>zvzwd12oos</Fingerprint>
-      <Integrity>r27LeLfLXPVI9UJnpS5em8T28+jnb/Hf3tXi2KXllsI=</Integrity>
+      <Fingerprint>ilwfyaeqin</Fingerprint>
+      <Integrity>xnzQaHDZq8A8kyessG/c4K4rYb2eM62cmkCC/WJbFMA=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\home.js'))</OriginalItemSpec>

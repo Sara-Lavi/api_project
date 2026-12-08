@@ -17,12 +17,14 @@ namespace ApiProject.Controllers
         private readonly IUserService _userService;
         private readonly IPasswordService _passwordService;
         private readonly IMapper _mapper;
+        private readonly int _minScore;
 
-        public UsersController(IUserService userService, IPasswordService passwordService, IMapper mapper)
+        public UsersController(IUserService userService, IPasswordService passwordService, IMapper mapper, IConfiguration configuration)
         {
             _userService = userService;
             _passwordService = passwordService;
             _mapper = mapper;
+            _minScore = configuration.GetValue<int>("PasswordStrength");
         }
 
         // GET api/<UsersController>/5
@@ -40,7 +42,7 @@ namespace ApiProject.Controllers
         [HttpPost]
         public async Task<ActionResult<UserDto>> Post([FromBody] UserRequestDto userDto)
         {
-            if (_passwordService.CheckStrongPass(userDto.Password) < 3)
+            if (_passwordService.CheckStrongPass(userDto.Password) < _minScore)
                 return BadRequest("Password too weak");
 
             User user_1 = await _userService.NewUserAsync(_mapper.Map<User>(userDto));
@@ -49,7 +51,7 @@ namespace ApiProject.Controllers
 
         [HttpPost("login")]
         public async Task<ActionResult<UserDto>> Post([FromBody] LoginDto loginDto)
-        { 
+        {
             User? user = await _userService.LoginAsync(loginDto.Email, loginDto.Password);
             if (user == null)
                 return NoContent();
@@ -60,7 +62,7 @@ namespace ApiProject.Controllers
         [HttpPut("{id}")]
         public async Task<IActionResult> Put(int id, [FromBody] UserRequestDto userDto)
         {
-            if (_passwordService.CheckStrongPass(userDto.Password) < 3)
+            if (_passwordService.CheckStrongPass(userDto.Password) < _minScore)
                 return BadRequest("Password too weak");
 
             await _userService.UpdateAsync(id, _mapper.Map<User>(userDto));

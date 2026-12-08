@@ -1,24 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\ApiProject\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|d:\\apiproject\\apiproject.dtos\\dtocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|solutionrelative:apiproject.dtos\\dtocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|d:\\apiproject\\apiproject.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|solutionrelative:apiproject.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -26,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -43,58 +26,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Category.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Entities\\Category.cs",
-              "RelativeDocumentMoniker": "ApiProject.Entities\\Category.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.Entities\\Category.cs",
-              "RelativeToolTip": "ApiProject.Entities\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T00:34:07.023Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "ApiProject\\Controllers\\CategoriesController.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject\\Controllers\\CategoriesController.cs*",
-              "RelativeToolTip": "ApiProject\\Controllers\\CategoriesController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T00:33:32.836Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DtoCategory.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoCategory.cs",
-              "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoCategory.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.DTOs\\DtoCategory.cs",
-              "RelativeToolTip": "ApiProject.DTOs\\DtoCategory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T00:33:28.025Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AutoMapper.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\AutoMapper.cs",
-              "RelativeDocumentMoniker": "ApiProject\\AutoMapper.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject\\AutoMapper.cs",
-              "RelativeToolTip": "ApiProject\\AutoMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T23:28:53.477Z",
-              "EditorCaption": ""
             }
           ]
         }
