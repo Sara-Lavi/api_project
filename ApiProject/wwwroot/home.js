@@ -78,7 +78,7 @@ const check = async () => {
         })
 
         if (response.ok) {
-            score = await response.json()
+            let score = await response.json()
             const prog = document.getElementById("passProg")
             prog.value = score
         }
