@@ -9,9 +9,9 @@ namespace ApiProject.Repositories
 {
     public class OrderRepository : IOrderRepository
     {
-        private readonly NesspresoContext _context;
+        private readonly NespressoContext _context;
 
-        public OrderRepository(NesspresoContext context)
+        public OrderRepository(NespressoContext context)
         {
             _context = context;
         }

@@ -13,7 +13,7 @@ namespace ApiProject.Repositories
 
         public Task<User?> LoginAsync(string email); 
 
-        public Task UpdateAsync(int id, User users);
+        public Task UpdateAsync(int id, User user);
 
         public Task<User?> GetByIdAsync(int id);
     }

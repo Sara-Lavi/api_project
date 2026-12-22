@@ -10,9 +10,9 @@ namespace ApiProject.Repositories
 {
     public class CategoryRepository : ICategoryRepository
     {
-        private readonly NesspresoContext _context;
+        private readonly NespressoContext _context;
 
-        public CategoryRepository(NesspresoContext context)
+        public CategoryRepository(NespressoContext context)
         {
             _context = context;
         }

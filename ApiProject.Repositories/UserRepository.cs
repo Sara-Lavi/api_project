@@ -2,7 +2,6 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
-using System.Text.Json;
 using System.Threading.Tasks;
 using ApiProject.Entities;
 using Microsoft.EntityFrameworkCore;
@@ -11,9 +10,9 @@ namespace ApiProject.Repositories
 {
     public class UserRepository : IUserRepository
     {
-        private readonly NesspresoContext _context;
+        private readonly NespressoContext _context;
 
-        public UserRepository(NesspresoContext context)
+        public UserRepository(NespressoContext context)
         {
             _context = context;
         }

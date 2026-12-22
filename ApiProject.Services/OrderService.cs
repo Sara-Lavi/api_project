@@ -22,7 +22,7 @@ namespace ApiProject.Services
 
         public async Task<Order> AddOrderAsync(Order order)
         {
-            _logger.LogInformation($"User placed an order. UserId: {order.UserId}.  OrderId: {order.Id}");
+            _logger.LogInformation("User placed an order. UserId: {UserId}. OrderId: {OrderId}", order.UserId, order.Id);
             return await _orderRepository.AddOrderAsync(order);
         }
 

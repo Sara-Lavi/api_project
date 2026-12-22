@@ -31,7 +31,7 @@ namespace ApiProject.Controllers
             {
                 return NotFound();
             }
-            return Ok(_mapper.Map<ProductDto>(products));
+            return Ok(_mapper.Map<IEnumerable<ProductDto>>(products));
         }
 
         // GET api/<ProductsController>/5

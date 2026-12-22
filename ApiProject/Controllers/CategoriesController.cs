@@ -13,10 +13,10 @@ namespace ApiProject.Controllers
     [ApiController]
     public class CategoriesController : ControllerBase
     {
-        private readonly ICategoryServicecs _categoryService;
+        private readonly ICategoryService _categoryService;
         private readonly IMapper _mapper;
 
-        public CategoriesController(ICategoryServicecs categoryService, IMapper mapper)
+        public CategoriesController(ICategoryService categoryService, IMapper mapper)
         {
             _categoryService = categoryService;
             _mapper = mapper;
@@ -28,7 +28,7 @@ namespace ApiProject.Controllers
             IEnumerable<Category> categories = await _categoryService.GetAsync();
             if (categories == null)
                 return NotFound();
-            return Ok(_mapper.Map<CategoryDto>(categories));
+            return Ok(_mapper.Map<IEnumerable<CategoryDto>>(categories));
         }
     }
 }

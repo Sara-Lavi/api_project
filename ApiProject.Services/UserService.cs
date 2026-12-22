@@ -22,25 +22,25 @@ namespace ApiProject.Services
 
         public async Task<User> NewUserAsync(User user)
         {
-            _logger.LogInformation($"New user registered. UserId: {user.Id}");
+            _logger.LogInformation("New user registered. UserId: {UserId}", user.Id);
             return await _userRepository.CreateAsync(user);
         }
 
         public async Task<User?> LoginAsync(string email, string password)
         {
-            User user = await _userRepository.LoginAsync(email);
+            User? user = await _userRepository.LoginAsync(email);
             if (user != null && user.Password == password)
             {
-                _logger.LogInformation($"User logged in. UserId: {user.Id}");
+                _logger.LogInformation("User logged in. UserId: {UserId}", user.Id);
                 return user;
             }
             return null;
         }
 
-        public async Task UpdateAsync(int id, User users)
+        public async Task UpdateAsync(int id, User user)
         {
-            _logger.LogInformation($"User updated items. UserId: {id}");
-            await _userRepository.UpdateAsync(id, users);
+            _logger.LogInformation("User updated items. UserId: {UserId}", id);
+            await _userRepository.UpdateAsync(id, user);
         }
 
         public async Task<User?> GetByIdAsync(int id)

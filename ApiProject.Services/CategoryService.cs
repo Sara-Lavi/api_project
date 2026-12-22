@@ -8,7 +8,7 @@ using ApiProject.Repositories;
 
 namespace ApiProject.Services
 {
-    public class CategoryService : ICategoryServicecs
+    public class CategoryService : ICategoryService
     {
         private readonly ICategoryRepository _categoryRepository;
 

@@ -1,5 +1,4 @@
-﻿using System.Text.Json;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using ApiProject.Entities;
 using ApiProject.Services;
 using ApiProject.DTOs;
@@ -45,8 +44,8 @@ namespace ApiProject.Controllers
             if (_passwordService.CheckStrongPass(userDto.Password) < _minScore)
                 return BadRequest("Password too weak");
 
-            User user_1 = await _userService.NewUserAsync(_mapper.Map<User>(userDto));
-            return CreatedAtAction(nameof(Get), new { id = user_1.Id }, _mapper.Map<UserDto>(user_1));
+            User createdUser = await _userService.NewUserAsync(_mapper.Map<User>(userDto));
+            return CreatedAtAction(nameof(Get), new { id = createdUser.Id }, _mapper.Map<UserDto>(createdUser));
         }  
 
         [HttpPost("login")]
@@ -54,7 +53,7 @@ namespace ApiProject.Controllers
         {
             User? user = await _userService.LoginAsync(loginDto.Email, loginDto.Password);
             if (user == null)
-                return NoContent();
+                return NotFound();
             return Ok(_mapper.Map<UserDto>(user));
         }
 
@@ -66,7 +65,7 @@ namespace ApiProject.Controllers
                 return BadRequest("Password too weak");
 
             await _userService.UpdateAsync(id, _mapper.Map<User>(userDto));
-            return Ok();
+            return NoContent();
         }
     }
 }

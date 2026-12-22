@@ -8,7 +8,7 @@ using ApiProject.Entities;
 namespace ApiProject.Services
 {
 
-    public interface ICategoryServicecs
+    public interface ICategoryService
     {
         public Task<IEnumerable<Category>> GetAsync();
     }

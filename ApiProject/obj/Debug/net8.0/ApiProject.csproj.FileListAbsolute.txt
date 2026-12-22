@@ -187,7 +187,6 @@ D:\ApiProject\ApiProject\obj\Debug\net8.0\staticwebassets\msbuild.build.ApiProje
 D:\ApiProject\ApiProject\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ApiProject.props
 D:\ApiProject\ApiProject\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ApiProject.props
 D:\ApiProject\ApiProject\obj\Debug\net8.0\staticwebassets.pack.json
-D:\ApiProject\ApiProject\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\ApiProject\ApiProject\obj\Debug\net8.0\ApiProject.csproj.Up2Date
 D:\ApiProject\ApiProject\obj\Debug\net8.0\ApiProject.dll
 D:\ApiProject\ApiProject\obj\Debug\net8.0\refint\ApiProject.dll
@@ -307,3 +306,15 @@ D:\ApiProject\ApiProject\bin\Debug\net8.0\AutoMapper.dll
 D:\ApiProject\ApiProject\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 D:\ApiProject\ApiProject\bin\Debug\net8.0\ApiProject.DTOs.dll
 D:\ApiProject\ApiProject\bin\Debug\net8.0\ApiProject.DTOs.pdb
+D:\ApiProject\ApiProject\bin\Debug\net8.0\nlog.config
+D:\ApiProject\ApiProject\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\MailKit.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\MimeKit.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\NLog.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\NLog.Extensions.Logging.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\NLog.MailKit.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\NLog.Web.AspNetCore.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\ApiProject\ApiProject\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll

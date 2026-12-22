@@ -1,19 +1,19 @@
 {
   "Files": [
     {
-      "Id": "D:\\ApiProject\\ApiProject\\wwwroot\\home.html",
+      "Id": "d:\\ApiProject\\ApiProject\\wwwroot\\home.html",
       "PackagePath": "staticwebassets\\home.html"
     },
     {
-      "Id": "D:\\ApiProject\\ApiProject\\wwwroot\\home.js",
+      "Id": "d:\\ApiProject\\ApiProject\\wwwroot\\home.js",
       "PackagePath": "staticwebassets\\home.js"
     },
     {
-      "Id": "D:\\ApiProject\\ApiProject\\wwwroot\\update.html",
+      "Id": "d:\\ApiProject\\ApiProject\\wwwroot\\update.html",
       "PackagePath": "staticwebassets\\update.html"
     },
     {
-      "Id": "D:\\ApiProject\\ApiProject\\wwwroot\\update.js",
+      "Id": "d:\\ApiProject\\ApiProject\\wwwroot\\update.js",
       "PackagePath": "staticwebassets\\update.js"
     },
     {

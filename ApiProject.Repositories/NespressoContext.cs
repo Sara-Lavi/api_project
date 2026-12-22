@@ -5,9 +5,9 @@ using Microsoft.EntityFrameworkCore;
 
 namespace ApiProject.Repositories;
 
-public partial class NesspresoContext : DbContext
+public partial class NespressoContext : DbContext
 {
-    public NesspresoContext(DbContextOptions<NesspresoContext> options)
+    public NespressoContext(DbContextOptions<NespressoContext> options)
         : base(options)
     {
     }
