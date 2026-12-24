@@ -5,85 +5,142 @@ using System.Text;
 using System.Threading.Tasks;
 using ApiProject.Entities;
 using ApiProject.Repositories;
+using Microsoft.EntityFrameworkCore;
 
 namespace ApiProject.Tests.IntegrationTests
 {
     [Collection(DatabaseCollection.Name)]
-    public class ProductRepositoryIntegrationTests
+    public class ProductRepositoryIntegrationTests : IAsyncLifetime
     {
+        private static readonly int?[] NoCategories = new int?[0];
+
         private readonly DatabaseFixture _fixture;
+        private Category _coffee = null!;
+        private Category _machines = null!;
+        private Category _accessories = null!;
+        private Product _espresso = null!;
+        private Product _lungo = null!;
+        private Product _vertuo = null!;
+        private Product _frother = null!;
 
         public ProductRepositoryIntegrationTests(DatabaseFixture fixture)
         {
             _fixture = fixture;
         }
 
-        // Seeds one category with three products. Names share a unique tag, so the name filter isolates this test's data.
-        private async Task<(string tag, Category category, List<Product> products)> SeedProductsAsync()
+        // Each test starts from the same four products, so a single filter can be tested on its own.
+        // Safe because the Database collection runs integration tests one at a time.
+        public async Task InitializeAsync()
         {
-            string tag = Guid.NewGuid().ToString("N").Substring(0, 8);
-            Category category = new Category { CategoryName = $"Coffee {tag}" };
-            List<Product> products = new List<Product>
-            {
-                new Product { ProductName = $"Espresso {tag}", Description = "Strong", Price = 30, Category = category },
-                new Product { ProductName = $"Lungo {tag}", Description = "Mild", Price = 25, Category = category },
-                new Product { ProductName = $"Ristretto {tag}", Description = "Strong", Price = 40, Category = category }
-            };
             using NespressoContext context = _fixture.CreateContext();
-            context.Products.AddRange(products);
+            await context.OrderItems.ExecuteDeleteAsync();
+            await context.Products.ExecuteDeleteAsync();
+
+            _coffee = new Category { CategoryName = "Coffee" };
+            _machines = new Category { CategoryName = "Machines" };
+            _accessories = new Category { CategoryName = "Accessories" };
+            _espresso = new Product { ProductName = "Espresso Capsules", Description = "Strong coffee", Price = 30, Category = _coffee };
+            _lungo = new Product { ProductName = "Lungo Capsules", Description = "Mild coffee", Price = 25, Category = _coffee };
+            _vertuo = new Product { ProductName = "Vertuo Machine", Description = "Coffee machine", Price = 600, Category = _machines };
+            _frother = new Product { ProductName = "Milk Frother", Description = "Milk foam", Price = 300, Category = _accessories };
+            context.Products.AddRange(_espresso, _lungo, _vertuo, _frother);
             await context.SaveChangesAsync();
-            return (tag, category, products);
+        }
+
+        public Task DisposeAsync()
+        {
+            return Task.CompletedTask;
+        }
+
+        private async Task<(IEnumerable<Product> products, int total)> GetAsync(string? name, string? desc, int?[] categoriesId, int? minPrice, int? maxPrice, int position = 1, int skip = 10)
+        {
+            using NespressoContext context = _fixture.CreateContext();
+            ProductRepository productRepository = new ProductRepository(context);
+            return await productRepository.GetAsync(name, desc, categoriesId, minPrice, maxPrice, position, skip);
+        }
+
+        private static IEnumerable<string?> NamesOf(IEnumerable<Product> products)
+        {
+            return products.Select(product => product.ProductName);
         }
 
         [Fact]
-        public async Task GetAsync_FilterByName_ReturnsMatchingProductsOrderedByPriceWithCategory()
+        public async Task GetAsync_NoFilters_ReturnsAllProductsOrderedByPriceWithCategory()
         {
-            var (tag, category, _) = await SeedProductsAsync();
-            using NespressoContext context = _fixture.CreateContext();
-            ProductRepository productRepository = new ProductRepository(context);
+            var (products, total) = await GetAsync(null, null, NoCategories, null, null);
 
-            var (products, total) = await productRepository.GetAsync(tag, null, new int?[0], null, null, 1, 10);
+            Assert.Equal(new[] { "Lungo Capsules", "Espresso Capsules", "Milk Frother", "Vertuo Machine" }, NamesOf(products));
+            Assert.Equal(4, total);
+            Assert.All(products, product => Assert.NotNull(product.Category));
+        }
 
-            Assert.Equal(new int?[] { 25, 30, 40 }, products.Select(product => product.Price));
+        [Fact]
+        public async Task GetAsync_FilterByName_ReturnsProductsWhoseNameContainsText()
+        {
+            var (products, total) = await GetAsync("Capsules", null, NoCategories, null, null);
+
+            Assert.Equal(new[] { "Lungo Capsules", "Espresso Capsules" }, NamesOf(products));
+            Assert.Equal(2, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_FilterByDescription_ReturnsProductsWhoseDescriptionContainsText()
+        {
+            var (products, total) = await GetAsync(null, "foam", NoCategories, null, null);
+
+            Assert.Equal(new[] { "Milk Frother" }, NamesOf(products));
+            Assert.Equal(1, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_FilterByCategories_ReturnsProductsInAnyOfTheCategories()
+        {
+            var (products, total) = await GetAsync(null, null, new int?[] { _coffee.Id, _accessories.Id }, null, null);
+
+            Assert.Equal(new[] { "Lungo Capsules", "Espresso Capsules", "Milk Frother" }, NamesOf(products));
             Assert.Equal(3, total);
-            Assert.All(products, product => Assert.Equal(category.CategoryName, product.Category?.CategoryName));
         }
 
         [Fact]
-        public async Task GetAsync_DescriptionCategoryAndPriceFilters_ReturnsOnlyMatchingProducts()
+        public async Task GetAsync_FilterByMinPrice_ReturnsProductsAtOrAboveMinPrice()
         {
-            var (tag, category, _) = await SeedProductsAsync();
-            using NespressoContext context = _fixture.CreateContext();
-            ProductRepository productRepository = new ProductRepository(context);
+            var (products, total) = await GetAsync(null, null, NoCategories, 300, null);
 
-            var (products, total) = await productRepository.GetAsync(tag, "Strong", new int?[] { category.Id }, 35, 50, 1, 10);
+            Assert.Equal(new[] { "Milk Frother", "Vertuo Machine" }, NamesOf(products));
+            Assert.Equal(2, total);
+        }
 
-            Product product = Assert.Single(products);
-            Assert.Equal($"Ristretto {tag}", product.ProductName);
+        [Fact]
+        public async Task GetAsync_FilterByMaxPrice_ReturnsProductsAtOrBelowMaxPrice()
+        {
+            var (products, total) = await GetAsync(null, null, NoCategories, null, 30);
+
+            Assert.Equal(new[] { "Lungo Capsules", "Espresso Capsules" }, NamesOf(products));
+            Assert.Equal(2, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_AllFilters_ReturnsOnlyProductsMatchingEveryFilter()
+        {
+            var (products, total) = await GetAsync("Capsules", "Strong", new int?[] { _coffee.Id }, 26, 100);
+
+            Assert.Equal(new[] { "Espresso Capsules" }, NamesOf(products));
             Assert.Equal(1, total);
         }
 
         [Fact]
         public async Task GetAsync_SecondPage_ReturnsRemainingProductsAndTotalOfAllMatches()
         {
-            var (tag, _, _) = await SeedProductsAsync();
-            using NespressoContext context = _fixture.CreateContext();
-            ProductRepository productRepository = new ProductRepository(context);
+            var (products, total) = await GetAsync(null, null, NoCategories, null, null, position: 2, skip: 3);
 
-            var (products, total) = await productRepository.GetAsync(tag, null, new int?[0], null, null, 2, 2);
-
-            Product product = Assert.Single(products);
-            Assert.Equal(40, product.Price);
-            Assert.Equal(3, total);
+            Assert.Equal(new[] { "Vertuo Machine" }, NamesOf(products));
+            Assert.Equal(4, total);
         }
 
         [Fact]
         public async Task GetAsync_NoMatches_ReturnsEmptyListAndZeroTotal()
         {
-            using NespressoContext context = _fixture.CreateContext();
-            ProductRepository productRepository = new ProductRepository(context);
-
-            var (products, total) = await productRepository.GetAsync(Guid.NewGuid().ToString("N"), null, new int?[0], null, null, 1, 10);
+            var (products, total) = await GetAsync("Tea", null, NoCategories, null, null);
 
             Assert.Empty(products);
             Assert.Equal(0, total);
@@ -92,15 +149,14 @@ namespace ApiProject.Tests.IntegrationTests
         [Fact]
         public async Task GetByIdAsync_ExistingId_ReturnsProductWithCategory()
         {
-            var (_, category, seededProducts) = await SeedProductsAsync();
             using NespressoContext context = _fixture.CreateContext();
             ProductRepository productRepository = new ProductRepository(context);
 
-            Product? product = await productRepository.GetByIdAsync(seededProducts[0].Id);
+            Product? product = await productRepository.GetByIdAsync(_vertuo.Id);
 
             Assert.NotNull(product);
-            Assert.Equal(seededProducts[0].ProductName, product.ProductName);
-            Assert.Equal(category.CategoryName, product.Category?.CategoryName);
+            Assert.Equal("Vertuo Machine", product.ProductName);
+            Assert.Equal("Machines", product.Category?.CategoryName);
         }
 
         [Fact]

@@ -77,6 +77,19 @@ namespace ApiProject.Tests.UnitTests.Repositories
             _contextMock.Verify(context => context.SaveChangesAsync(It.IsAny<CancellationToken>()), Times.Once);
         }
 
+        // EF throws DbUpdateConcurrencyException when the UPDATE affects no rows, i.e. the user does not exist.
+        [Fact]
+        public async Task UpdateAsync_UnknownId_ThrowsDbUpdateConcurrencyException()
+        {
+            Mock<DbSet<User>> usersMock = new Mock<DbSet<User>>();
+            _contextMock.Setup(context => context.Users).Returns(usersMock.Object);
+            _contextMock
+                .Setup(context => context.SaveChangesAsync(It.IsAny<CancellationToken>()))
+                .ThrowsAsync(new DbUpdateConcurrencyException("The user does not exist."));
+
+            await Assert.ThrowsAsync<DbUpdateConcurrencyException>(() => _userRepository.UpdateAsync(99, CreateUser(id: 0)));
+        }
+
         [Fact]
         public async Task GetByIdAsync_ExistingId_ReturnsUser()
         {

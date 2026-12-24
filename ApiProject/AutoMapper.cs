@@ -10,12 +10,12 @@ namespace ApiProject
         {
             CreateMap<User, UserDto>();
             CreateMap<UserRequestDto, User>();
-            CreateMap<CategoryDto, Category>();
+            CreateMap<Category, CategoryDto>();
             CreateMap<Product, ProductDto>();
             CreateMap<DtoOrderForCreate, Order>();
             CreateMap<Order, DtoOrderPresentation>();
             CreateMap<DtoOrderItem, OrderItem>();
-            CreateMap<DtoOrderItemPresentation, OrderItem>();
+            CreateMap<OrderItem, DtoOrderItemPresentation>();
         }
     }
 }

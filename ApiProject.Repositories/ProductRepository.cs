@@ -39,7 +39,7 @@ namespace ApiProject.Repositories
         
         public async Task<Product?> GetByIdAsync(int id)
         {
-            Product? product = _context.Products.Include(product => product.Category).Where(p => p.Id == id).FirstOrDefault();
+            Product? product = await _context.Products.Include(product => product.Category).Where(p => p.Id == id).FirstOrDefaultAsync();
             return product;
         }
     }

@@ -13,9 +13,12 @@ namespace ApiProject.Tests.UnitTests.Repositories
 {
     public class ProductRepositoryUnitTests
     {
+        private static readonly int?[] NoCategories = new int?[0];
+
         private readonly Mock<NespressoContext> _contextMock;
         private readonly ProductRepository _productRepository;
 
+        // Ordered by price: Lungo (2), Espresso (1), Frother (4), Vertuo (3).
         public ProductRepositoryUnitTests()
         {
             _contextMock = new Mock<NespressoContext>(new DbContextOptions<NespressoContext>());
@@ -32,34 +35,70 @@ namespace ApiProject.Tests.UnitTests.Repositories
         [Fact]
         public async Task GetAsync_NoFilters_ReturnsAllProductsOrderedByPrice()
         {
-            var (products, total) = await _productRepository.GetAsync(null, null, new int?[0], null, null, 1, 10);
+            var (products, total) = await _productRepository.GetAsync(null, null, NoCategories, null, null, 1, 10);
 
             Assert.Equal(new[] { 2, 1, 4, 3 }, products.Select(product => product.Id));
             Assert.Equal(4, total);
         }
 
         [Fact]
-        public async Task GetAsync_FilterByNameAndCategory_ReturnsOnlyMatchingProducts()
+        public async Task GetAsync_FilterByName_ReturnsProductsWhoseNameContainsText()
         {
-            var (products, total) = await _productRepository.GetAsync("Capsules", null, new int?[] { 1 }, null, null, 1, 10);
+            var (products, total) = await _productRepository.GetAsync("Capsules", null, NoCategories, null, null, 1, 10);
 
             Assert.Equal(new[] { 2, 1 }, products.Select(product => product.Id));
             Assert.Equal(2, total);
         }
 
         [Fact]
-        public async Task GetAsync_PriceRange_ReturnsProductsInsideRange()
+        public async Task GetAsync_FilterByDescription_ReturnsProductsWhoseDescriptionContainsText()
         {
-            var (products, total) = await _productRepository.GetAsync(null, null, new int?[0], 26, 400, 1, 10);
+            var (products, total) = await _productRepository.GetAsync(null, "foam", NoCategories, null, null, 1, 10);
 
-            Assert.Equal(new[] { 1, 4 }, products.Select(product => product.Id));
+            Assert.Equal(new[] { 4 }, products.Select(product => product.Id));
+            Assert.Equal(1, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_FilterByCategories_ReturnsProductsInAnyOfTheCategories()
+        {
+            var (products, total) = await _productRepository.GetAsync(null, null, new int?[] { 1, 3 }, null, null, 1, 10);
+
+            Assert.Equal(new[] { 2, 1, 4 }, products.Select(product => product.Id));
+            Assert.Equal(3, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_FilterByMinPrice_ReturnsProductsAtOrAboveMinPrice()
+        {
+            var (products, total) = await _productRepository.GetAsync(null, null, NoCategories, 300, null, 1, 10);
+
+            Assert.Equal(new[] { 4, 3 }, products.Select(product => product.Id));
             Assert.Equal(2, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_FilterByMaxPrice_ReturnsProductsAtOrBelowMaxPrice()
+        {
+            var (products, total) = await _productRepository.GetAsync(null, null, NoCategories, null, 30, 1, 10);
+
+            Assert.Equal(new[] { 2, 1 }, products.Select(product => product.Id));
+            Assert.Equal(2, total);
+        }
+
+        [Fact]
+        public async Task GetAsync_AllFilters_ReturnsOnlyProductsMatchingEveryFilter()
+        {
+            var (products, total) = await _productRepository.GetAsync("Capsules", "Strong", new int?[] { 1 }, 26, 100, 1, 10);
+
+            Assert.Equal(new[] { 1 }, products.Select(product => product.Id));
+            Assert.Equal(1, total);
         }
 
         [Fact]
         public async Task GetAsync_SecondPage_ReturnsNextProductsAndTotalOfAllMatches()
         {
-            var (products, total) = await _productRepository.GetAsync(null, null, new int?[0], null, null, 2, 3);
+            var (products, total) = await _productRepository.GetAsync(null, null, NoCategories, null, null, 2, 3);
 
             Assert.Equal(new[] { 3 }, products.Select(product => product.Id));
             Assert.Equal(4, total);
@@ -68,7 +107,7 @@ namespace ApiProject.Tests.UnitTests.Repositories
         [Fact]
         public async Task GetAsync_NoMatches_ReturnsEmptyListAndZeroTotal()
         {
-            var (products, total) = await _productRepository.GetAsync("Tea", null, new int?[0], null, null, 1, 10);
+            var (products, total) = await _productRepository.GetAsync("Tea", null, NoCategories, null, null, 1, 10);
 
             Assert.Empty(products);
             Assert.Equal(0, total);

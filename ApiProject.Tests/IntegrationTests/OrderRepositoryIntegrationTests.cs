@@ -66,6 +66,22 @@ namespace ApiProject.Tests.IntegrationTests
         }
 
         [Fact]
+        public async Task AddOrderAsync_ProductDoesNotExist_ThrowsDbUpdateException()
+        {
+            var (user, _) = await SeedUserAndProductAsync();
+            using NespressoContext context = _fixture.CreateContext();
+            OrderRepository orderRepository = new OrderRepository(context);
+            Order orderOfMissingProduct = new Order
+            {
+                UserId = user.Id,
+                Ordersum = 10,
+                OrderItems = new List<OrderItem> { new OrderItem { ProductId = 999999, Quantity = 1 } }
+            };
+
+            await Assert.ThrowsAsync<DbUpdateException>(() => orderRepository.AddOrderAsync(orderOfMissingProduct));
+        }
+
+        [Fact]
         public async Task GetByIdAsync_ExistingId_ReturnsOrder()
         {
             var (user, _) = await SeedUserAndProductAsync();
