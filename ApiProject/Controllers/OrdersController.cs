@@ -36,7 +36,7 @@ namespace ApiProject.Controllers
         [HttpPost]
         public async Task<ActionResult<DtoOrderPresentation>> Post([FromBody] DtoOrderForCreate orderDto)
         {
-            Order newOrder = await _orderService.AddOrderAsync(_mapper.Map<Order>(orderDto));
+            Order? newOrder = await _orderService.AddOrderAsync(_mapper.Map<Order>(orderDto));
 
             if (newOrder == null)
             {

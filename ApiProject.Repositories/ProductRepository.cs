@@ -17,7 +17,7 @@ namespace ApiProject.Repositories
             _context = context;
         }
 
-        public async Task<IEnumerable<Product>> GetAsync(string? name, string? desc, int?[] categoriesId, int? minPrice, int? maxPrice, int position, int skip)
+        public async Task<(IEnumerable<Product> products, int total)> GetAsync(string? name, string? desc, int?[] categoriesId, int? minPrice, int? maxPrice, int position, int skip)
         {
             var query = _context.Products.Include(product => product.Category).Where(product =>
             (name == null || (product.ProductName != null && product.ProductName.Contains(name)))
@@ -27,8 +27,14 @@ namespace ApiProject.Repositories
             && (maxPrice == null || product.Price <= maxPrice))
             .OrderBy(product => product.Price);
 
-            IEnumerable<Product> products = await query.ToListAsync();
-            return products;
+            List<Product> products = await query
+            .Include(p => p.Category)
+            .Skip((position - 1) * skip)
+            .Take(skip)
+            .ToListAsync();
+
+            int total = await query.CountAsync();
+            return (products, total);
         }
         
         public async Task<Product?> GetByIdAsync(int id)

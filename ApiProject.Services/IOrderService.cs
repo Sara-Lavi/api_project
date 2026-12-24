@@ -9,7 +9,7 @@ namespace ApiProject.Services
 {
     public interface IOrderService
     {
-        public Task<Order> AddOrderAsync(Order order);
+        public Task<Order?> AddOrderAsync(Order order);
 
         public Task<Order?> GetByIdAsync(int id);
     }

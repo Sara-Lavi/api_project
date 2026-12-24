@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\ApiProject\\ApiProject\\ApiProject.csproj": {}
+    "D:\\ApiProject\\ApiProject\\ApiProject.csproj": {}
   },
   "projects": {
-    "d:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj": {
+    "D:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj",
+        "projectUniqueName": "D:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj",
         "projectName": "ApiProject.DTOs",
-        "projectPath": "d:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj",
+        "projectPath": "D:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "d:\\ApiProject\\ApiProject.DTOs\\obj\\",
+        "outputPath": "D:\\ApiProject\\ApiProject.DTOs\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -346,14 +346,14 @@
         }
       }
     },
-    "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
+    "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj",
+        "projectUniqueName": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj",
         "projectName": "ApiProject.Entities",
-        "projectPath": "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj",
+        "projectPath": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "d:\\ApiProject\\ApiProject.Entities\\obj\\",
+        "outputPath": "D:\\ApiProject\\ApiProject.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -688,14 +688,14 @@
         }
       }
     },
-    "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
+    "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj",
+        "projectUniqueName": "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj",
         "projectName": "ApiProject.Repositories",
-        "projectPath": "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj",
+        "projectPath": "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "d:\\ApiProject\\ApiProject.Repositories\\obj\\",
+        "outputPath": "D:\\ApiProject\\ApiProject.Repositories\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -718,8 +718,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
-                "projectPath": "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj"
+              "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj"
               }
             }
           }
@@ -743,7 +743,7 @@
           "dependencies": {
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
-              "version": "[8.0.11, )"
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
@@ -1040,14 +1040,14 @@
         }
       }
     },
-    "d:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj": {
+    "D:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj",
+        "projectUniqueName": "D:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj",
         "projectName": "ApiProject.Services",
-        "projectPath": "d:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj",
+        "projectPath": "D:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "d:\\ApiProject\\ApiProject.Services\\obj\\",
+        "outputPath": "D:\\ApiProject\\ApiProject.Services\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1070,11 +1070,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
-                "projectPath": "d:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj"
+              "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Entities\\ApiProject.Entities.csproj"
               },
-              "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
-                "projectPath": "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj"
+              "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj"
               }
             }
           }
@@ -1395,14 +1395,14 @@
         }
       }
     },
-    "d:\\ApiProject\\ApiProject\\ApiProject.csproj": {
+    "D:\\ApiProject\\ApiProject\\ApiProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\ApiProject\\ApiProject\\ApiProject.csproj",
+        "projectUniqueName": "D:\\ApiProject\\ApiProject\\ApiProject.csproj",
         "projectName": "ApiProject",
-        "projectPath": "d:\\ApiProject\\ApiProject\\ApiProject.csproj",
+        "projectPath": "D:\\ApiProject\\ApiProject\\ApiProject.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "d:\\ApiProject\\ApiProject\\obj\\",
+        "outputPath": "D:\\ApiProject\\ApiProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1425,14 +1425,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "d:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj": {
-                "projectPath": "d:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj"
+              "D:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.DTOs\\ApiProject.DTOs.csproj"
               },
-              "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
-                "projectPath": "d:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj"
+              "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Repositories\\ApiProject.Repositories.csproj"
               },
-              "d:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj": {
-                "projectPath": "d:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj"
+              "D:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj": {
+                "projectPath": "D:\\ApiProject\\ApiProject.Services\\ApiProject.Services.csproj"
               }
             }
           }
@@ -1462,7 +1462,7 @@
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[8.0.11, )"
+              "version": "[10.0.16, )"
             },
             "Microsoft.QualityTools.Testing.Fakes": {
               "target": "Package",

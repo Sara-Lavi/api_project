@@ -11,6 +11,11 @@ namespace ApiProject.Services
     {
         public int CheckStrongPass(string pass)
         {
+            if(pass == "" || pass == null)
+            {
+                return 0;
+            }
+
             var result = Zxcvbn.Core.EvaluatePassword(pass);
             
             return result.Score;

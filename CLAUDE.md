@@ -7,11 +7,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Build: `dotnet build ApiProject.sln`
 - Run (Development, Swagger enabled): `dotnet run --project ApiProject --launch-profile https`
   - Serves https://localhost:7280 and http://localhost:5000. The launch URL is `home.html`, and Swagger is at `/swagger`.
-- There are no test projects and no linter configuration.
+- Test: `dotnet test ApiProject.Tests` (xUnit + Moq). Unit tests mock `NespressoContext` with Moq.EntityFrameworkCore; integration tests use `DatabaseFixture`, which creates and drops a separate `Nesspreso_Tests` database on the local SQL Server.
+- There is no linter configuration.
 
 ## Architecture
 
-ASP.NET Core 8 Web API, split into layers. Dependencies point one way:
+ASP.NET Core 10 Web API with EF Core 10, split into layers. Dependencies point one way:
 
 `ApiProject` → `ApiProject.Services` → `ApiProject.Repositories` → `ApiProject.Entities`
 (`ApiProject.DTOs` is referenced only by `ApiProject`.)

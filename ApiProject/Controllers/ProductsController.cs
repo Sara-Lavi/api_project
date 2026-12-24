@@ -26,7 +26,7 @@ namespace ApiProject.Controllers
         [HttpGet]
         public async Task<ActionResult<IEnumerable<ProductDto>>> Get(string? name, string? desc, int?[] categoriesId, int? minPrice, int? maxPrice, int position, int skip)
         {
-            IEnumerable<Product> products = await _productService.GetAsync(name, desc, categoriesId, minPrice, maxPrice, position, skip);
+            var(products, total) = await _productService.GetAsync(name, desc, categoriesId, minPrice, maxPrice, position, skip);
             if (products == null)
             {
                 return NotFound();

@@ -3,8 +3,36 @@
   "WorkspaceRootPath": "D:\\ApiProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|d:\\apiproject\\apiproject.entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|solutionrelative:apiproject.entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|d:\\apiproject\\apiproject.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|solutionrelative:apiproject.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFCD609B-EAD3-417A-AF2D-133AE72DD458}|ApiProject.Services\\ApiProject.Services.csproj|d:\\apiproject\\apiproject.services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFCD609B-EAD3-417A-AF2D-133AE72DD458}|ApiProject.Services\\ApiProject.Services.csproj|solutionrelative:apiproject.services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\controllers\\passwordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\passwordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|d:\\apiproject\\apiproject.dtos\\dtoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,20 +47,8 @@
       "RelativeMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|solutionrelative:apiproject.dtos\\dtoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|d:\\apiproject\\apiproject.entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|solutionrelative:apiproject.entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|d:\\apiproject\\apiproject.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC2B71A2-F6CD-44F9-8E7A-81E3D0F9B689}|ApiProject.Entities\\ApiProject.Entities.csproj|solutionrelative:apiproject.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9F012980-A6AC-4119-AE03-9D2F9B32D657}|ApiProject.Repositories\\ApiProject.Repositories.csproj|d:\\apiproject\\apiproject.repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -41,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|d:\\apiproject\\apiproject.dtos\\dtouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|solutionrelative:apiproject.dtos\\dtouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|d:\\apiproject\\apiproject\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB17EF21-DC53-4856-8D42-9345DBF17434}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DD124139-1790-4994-BEAC-0DCF8AEFC297}|ApiProject.DTOs\\ApiProject.DTOs.csproj|d:\\apiproject\\apiproject.dtos\\dtocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,7 +70,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -74,46 +86,72 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DtoProduct.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoProduct.cs",
-              "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoProduct.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.DTOs\\DtoProduct.cs",
-              "RelativeToolTip": "ApiProject.DTOs\\DtoProduct.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:06:09.77Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "DtoOrderItem.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoOrderItem.cs",
-              "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoOrderItem.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject.DTOs\\DtoOrderItem.cs",
-              "RelativeToolTip": "ApiProject.DTOs\\DtoOrderItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABVAAAAAAAAAA==",
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject.Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ApiProject.Services\\UserService.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject.Services\\UserService.cs",
+              "RelativeToolTip": "ApiProject.Services\\UserService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCkAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T20:18:23.803Z",
+              "WhenOpened": "2026-12-23T20:34:38.93Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
+              "Title": "nlog.config",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\nlog.config",
+              "RelativeDocumentMoniker": "ApiProject\\nlog.config",
+              "ToolTip": "D:\\ApiProject\\ApiProject\\nlog.config",
+              "RelativeToolTip": "ApiProject\\nlog.config",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-23T20:29:27.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiProject\\appsettings.json",
+              "ToolTip": "D:\\ApiProject\\ApiProject\\appsettings.json*",
+              "RelativeToolTip": "ApiProject\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-23T20:23:51.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PasswordsController.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Controllers\\PasswordsController.cs",
+              "RelativeDocumentMoniker": "ApiProject\\Controllers\\PasswordsController.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject\\Controllers\\PasswordsController.cs",
+              "RelativeToolTip": "ApiProject\\Controllers\\PasswordsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T22:50:32.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "OrderItem.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject.Entities\\OrderItem.cs",
               "RelativeDocumentMoniker": "ApiProject.Entities\\OrderItem.cs",
               "ToolTip": "D:\\ApiProject\\ApiProject.Entities\\OrderItem.cs",
               "RelativeToolTip": "ApiProject.Entities\\OrderItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-20T20:16:30.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "Order.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject.Entities\\Order.cs",
               "RelativeDocumentMoniker": "ApiProject.Entities\\Order.cs",
@@ -126,7 +164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "DtoOrder.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoOrder.cs",
               "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoOrder.cs",
@@ -134,12 +172,11 @@
               "RelativeToolTip": "ApiProject.DTOs\\DtoOrder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T20:07:26.722Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T20:07:26.722Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject.Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "ApiProject.Repositories\\UserRepository.cs",
@@ -147,50 +184,61 @@
               "RelativeToolTip": "ApiProject.Repositories\\UserRepository.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T14:00:43.281Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T14:00:43.281Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AutoMapper.cs",
-              "DocumentMoniker": "D:\\ApiProject\\ApiProject\\AutoMapper.cs",
-              "RelativeDocumentMoniker": "ApiProject\\AutoMapper.cs",
-              "ToolTip": "D:\\ApiProject\\ApiProject\\AutoMapper.cs",
-              "RelativeToolTip": "ApiProject\\AutoMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T20:22:23.071Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "UsersController.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "ApiProject\\Controllers\\UsersController.cs",
               "ToolTip": "D:\\ApiProject\\ApiProject\\Controllers\\UsersController.cs",
               "RelativeToolTip": "ApiProject\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAIwEgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABkAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T18:24:29.329Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
+              "Title": "DtoProduct.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoProduct.cs",
+              "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoProduct.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject.DTOs\\DtoProduct.cs",
+              "RelativeToolTip": "ApiProject.DTOs\\DtoProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T21:06:09.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Program.cs",
               "RelativeDocumentMoniker": "ApiProject\\Program.cs",
               "ToolTip": "D:\\ApiProject\\ApiProject\\Program.cs",
               "RelativeToolTip": "ApiProject\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCAAAABUAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCAAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T20:23:33.576Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
+              "Title": "DtoOrderItem.cs",
+              "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoOrderItem.cs",
+              "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoOrderItem.cs",
+              "ToolTip": "D:\\ApiProject\\ApiProject.DTOs\\DtoOrderItem.cs",
+              "RelativeToolTip": "ApiProject.DTOs\\DtoOrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T20:18:23.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "DtoCategory.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoCategory.cs",
               "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoCategory.cs",
@@ -202,7 +250,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "OrdersController.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject\\Controllers\\OrdersController.cs",
               "RelativeDocumentMoniker": "ApiProject\\Controllers\\OrdersController.cs",
@@ -210,12 +258,11 @@
               "RelativeToolTip": "ApiProject\\Controllers\\OrdersController.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAqwCAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T22:12:04.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T22:12:04.815Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "DtoUser.cs",
               "DocumentMoniker": "D:\\ApiProject\\ApiProject.DTOs\\DtoUser.cs",
               "RelativeDocumentMoniker": "ApiProject.DTOs\\DtoUser.cs",

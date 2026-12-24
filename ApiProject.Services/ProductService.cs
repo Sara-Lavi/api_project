@@ -16,7 +16,7 @@ namespace ApiProject.Services
         {
             _productRepository = productRepository;
         }
-        public async Task<IEnumerable<Product>> GetAsync(string? name, string? desc, int?[] categoriesId, int? minPrice, int? maxPrice, int position, int skip)
+        public async Task<(IEnumerable<Product> products, int total)> GetAsync(string? name, string? desc, int?[] categoriesId, int? minPrice, int? maxPrice, int position, int skip)
         {
             return await _productRepository.GetAsync(name, desc, categoriesId, minPrice, maxPrice, position, skip);
         }
