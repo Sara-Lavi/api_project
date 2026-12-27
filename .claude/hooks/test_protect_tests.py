@@ -140,6 +140,18 @@ class EditWriteTests(HookTestCase):
         self.check_file("allow", "Edit", {"file_path": self.path(NEW_TEST), "old_string": "{ }",
                                           "new_string": "{ /* more */ }"})
 
+    def test_short_name_paths(self):
+        # A literal short name is denied even if it does not exist.
+        self.check_file("deny", "Edit", {"file_path": self.path("APIPRO~1.TES/UnitTests/X.cs"),
+                                         "old_string": "a", "new_string": "b"})
+        # The real short name of a tracked test file.
+        import ctypes
+        buf = ctypes.create_unicode_buffer(32768)
+        ctypes.windll.kernel32.GetShortPathNameW(self.path(TEST_FILE), buf, len(buf))
+        if "~" not in buf.value:
+            self.skipTest("8.3 short names are disabled on this volume")
+        self.check_file("deny", "Edit", {"file_path": buf.value, "old_string": "a", "new_string": "b"})
+
     def test_bin_and_obj_are_not_protected(self):
         self.check_file("allow", "Write", {"file_path": self.path("ApiProject.Tests/obj/Debug/x.txt"),
                                            "content": "x"})
@@ -207,7 +219,8 @@ class ShellTests(HookTestCase):
         self.check_cmd("deny", "rm -rf .", "rm -rf ..", "rm -rf Api*", "rm *.Tests/x.cs", "rm $P/Tests/x.cs",
                        "rm APIPRO~1\\x.cs", "rm -rf ~/.claude", "tar -xf a.tar",
                        "F=ApiProject.Tests; rm -rf $F", "cd ApiProject.Tests && rm UnitTests/x.cs",
-                       "bash -c \"rm -rf Api*\"", "rm $(echo QXBp)")
+                       "bash -c \"rm -rf Api*\"", "rm $(echo QXBp)",
+                       "D=ApiProject; rm $D.Tests/UnitTests/X.cs", "D=ApiProject; rm ${D}.Tests/UnitTests/X.cs")
         self.check_cmd("deny", "Expand-Archive a.zip",
                        "Get-ChildItem -Recurse | ForEach-Object { Remove-Item $_.FullName }", tool="PowerShell")
 

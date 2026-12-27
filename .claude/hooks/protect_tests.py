@@ -39,7 +39,7 @@ TEST_CONTENT_RE = re.compile(r"global\s+using|\[\s*assembly\s*:|ModuleInitialize
 BUILD_CONTENT_RE = re.compile(r"ApiProject\.Tests|Compile\s+Remove|<\s*Delete", re.IGNORECASE)
 SETTINGS_RE = re.compile(r"(?<![\w.-])settings[\w.-]*\.json")
 BUILD_MENTION_RE = re.compile(r"\.(?:csproj|props|targets)\b|directory\.build\.")
-VAR_RE = re.compile(r"(?:\$\{?[\w:]+\}?|%\w+%)[/\\]*(?:tests|hooks|settings)", re.IGNORECASE)
+VAR_RE = re.compile(r"(?:\$\{?[\w:]+\}?|%\w+%)[./\\]*(?:tests|hooks|settings)", re.IGNORECASE)
 SHORT_NAME_RE = re.compile(r"~\d")
 ASSIGN_RE = re.compile(r"^[A-Za-z_]\w*=")
 REDIR_OP_RE = re.compile(r">>|>\||>&|>|<<<|<<-|<<|<&|<>|<")
@@ -215,11 +215,22 @@ def new_contents(tool: str, ti: dict) -> list[str]:
     return [v for v in values if isinstance(v, str)]
 
 
+def real_path(p: str) -> str:
+    """The real path, with Windows short names expanded. For a new file, the parent folder is resolved."""
+    if os.path.exists(p):
+        return os.path.realpath(p)
+    parent, name = os.path.split(p)
+    return os.path.join(os.path.realpath(parent), name)
+
+
 def check_file_tool(tool: str, ti: dict, cwd: str, ctx: Ctx) -> str | None:
     path = ti.get("notebook_path") if tool == "NotebookEdit" else ti.get("file_path")
     if not isinstance(path, str) or not path.strip():
         return None
-    p = ctx.to_abs(path, cwd)
+    if SHORT_NAME_RE.search(path):
+        return (f"protect_tests: {path} uses a Windows short name (such as ~1), which can hide a "
+                "protected path. Use the full path.")
+    p = real_path(ctx.to_abs(path, cwd))
     k = key(p)
     if ctx.in_hooks(k):
         return f"protect_tests: {path} is in .claude/hooks, which is locked. Only the user may change the hooks."
